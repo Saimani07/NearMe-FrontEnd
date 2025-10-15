@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/NearMe/static/css/main.db8373c9.css",
+    "main.js": "/NearMe/static/js/main.f026831b.js",
+    "static/js/453.8381102b.chunk.js": "/NearMe/static/js/453.8381102b.chunk.js",
+    "index.html": "/NearMe/index.html",
+    "main.db8373c9.css.map": "/NearMe/static/css/main.db8373c9.css.map",
+    "main.f026831b.js.map": "/NearMe/static/js/main.f026831b.js.map",
+    "453.8381102b.chunk.js.map": "/NearMe/static/js/453.8381102b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.db8373c9.css",
+    "static/js/main.f026831b.js"
+  ]
+}
