@@ -1,0 +1,8 @@
+Project Architecture
+This application is built on a classic Client-Server Architecture.
+
+Frontend (Client-Side): This is the user interface (UI) that runs in the web browser. It is built using React.js. Its main job is to display the search bar, category buttons, and results. When a user searches for a location or clicks a category, the React app sends an HTTP request (like GET /listMovies?location=Hyderabad) to the backend server.
+
+Backend (Server-Side): This is built using Java and Spring Boot. It acts as the "brain" of the application. It receives requests from the frontend, figures out what data is needed, and sends it back as JSON.
+
+Data Layer (Embedded H2 Database): Instead of a separate database like MongoDB, this project uses an embedded H2 database. This is a lightweight, local database that is created and populated with data every time you start the Spring Boot application. The data is "hardcoded" in the DemoApplication.java file. This makes the project completely self-contained and easy to run without any external database setup.
